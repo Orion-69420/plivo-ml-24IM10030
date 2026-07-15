@@ -1,0 +1,8 @@
+# experiment scratch (per-run ckpts + logs, ~GBs)
+starter/exp/
+__pycache__/
+*.pyc
+*.out
+*.log
+# duplicate of starter/ckpt.pt (the graded deliverable)
+starter/champion/ckpt.pt
